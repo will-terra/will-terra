@@ -1,6 +1,6 @@
 # Hi, I'm William 👋
 
-**Full Stack Engineer · Ruby on Rails & React** — 3 years building multi-tenant web apps that real people depend on, from municipal public-service systems to international e-commerce UI.
+**Full Stack Engineer · Ruby on Rails & React**  3 years building multi-tenant web apps that real people depend on, from municipal public-service systems to international e-commerce UI.
 
 📍 Rio Grande do Sul, Brazil · 🌎 Open to remote roles · 💬 Portuguese & English
 
